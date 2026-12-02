@@ -1,0 +1,8 @@
+numpy
+torch
+gpytorch
+matplotlib
+tqdm
+mlflow
+openpyxl
+typing_extensions>=4.13
